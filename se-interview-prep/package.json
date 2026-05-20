@@ -1,0 +1,13 @@
+{
+  "name": "se-interview-prep",
+  "version": "1.0.0",
+  "description": "AI-powered SE interview coach for AE → SE transition",
+  "type": "module",
+  "main": "coach.js",
+  "scripts": {
+    "start": "node coach.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}

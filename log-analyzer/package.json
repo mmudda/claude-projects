@@ -1,0 +1,14 @@
+{
+  "name": "log-analyzer",
+  "version": "1.0.0",
+  "description": "Claude-powered log analysis for Sumo Logic and CloudTrail",
+  "type": "module",
+  "main": "analyze.js",
+  "scripts": {
+    "start": "node analyze.js --interactive",
+    "demo": "node analyze.js --file ./sample-logs/cloudtrail-error.json"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}

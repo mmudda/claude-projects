@@ -1,0 +1,30 @@
+[
+  {
+    "eventVersion": "1.08",
+    "eventTime": "2026-05-19T14:23:01Z",
+    "eventName": "GetObject",
+    "errorCode": "AccessDenied",
+    "errorMessage": "User: arn:aws:iam::123456789012:role/SumoLogicRole is not authorized to perform: s3:GetObject on resource: arn:aws:s3:::my-cloudtrail-bucket/AWSLogs/123456789012/CloudTrail/us-east-1/2026/05/19/cloudtrail.json.gz",
+    "requestParameters": {
+      "bucketName": "my-cloudtrail-bucket",
+      "key": "AWSLogs/123456789012/CloudTrail/us-east-1/2026/05/19/cloudtrail.json.gz"
+    },
+    "userIdentity": {
+      "type": "AssumedRole",
+      "arn": "arn:aws:iam::123456789012:role/SumoLogicRole"
+    },
+    "awsRegion": "us-east-1",
+    "sourceIPAddress": "52.4.212.100"
+  },
+  {
+    "eventVersion": "1.08",
+    "eventTime": "2026-05-19T14:23:05Z",
+    "eventName": "Publish",
+    "errorCode": "AuthorizationError",
+    "errorMessage": "User is not authorized to perform sns:Publish",
+    "requestParameters": {
+      "topicArn": "arn:aws:sns:us-east-1:123456789012:cloudtrail-to-sumo"
+    },
+    "awsRegion": "us-east-1"
+  }
+]
